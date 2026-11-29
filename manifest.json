@@ -1,9 +1,9 @@
 {
- "version": "2026.11.29.3",
- "generated_at": "2026-11-29T19:01:35.081Z",
+ "version": "2026.11.29.6",
+ "generated_at": "2026-11-29T19:07:28.745Z",
  "banks": {
   "core_car": {
-   "version": "2026.11.29.3",
+   "version": "2026.11.29.6",
    "url": "banks/core_car.json"
   },
   "core_cdl": {
