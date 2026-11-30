@@ -1,17 +1,17 @@
 {
  "version": "2026.11.30.4",
- "generated_at": "2026-11-30T17:43:05.467Z",
+ "generated_at": "2026-11-30T18:06:56.442Z",
  "banks": {
   "core_car": {
    "version": "2026.11.30.4",
    "url": "banks/core_car.json"
   },
   "core_cdl": {
-   "version": "2026.11.29.4",
+   "version": "2026.11.30",
    "url": "banks/core_cdl.json"
   },
   "core_motorcycle": {
-   "version": "2026.11.29.4",
+   "version": "2026.11.30",
    "url": "banks/core_motorcycle.json"
   },
   "state_ak": {
@@ -603,7 +603,7 @@
    "url": "banks/state_wa_motorcycle.json"
   },
   "state_wi_motorcycle": {
-   "version": "2026.11.26",
+   "version": "2026.11.30",
    "url": "banks/state_wi_motorcycle.json"
   },
   "state_wv_motorcycle": {
