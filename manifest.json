@@ -1,6 +1,6 @@
 {
- "version": "2026.11.30.4",
- "generated_at": "2026-11-30T18:06:56.442Z",
+ "version": "2026.12.02",
+ "generated_at": "2026-12-02T18:06:02.304Z",
  "banks": {
   "core_car": {
    "version": "2026.11.30.4",
@@ -567,7 +567,7 @@
    "url": "banks/state_pa_motorcycle.json"
   },
   "state_ri_motorcycle": {
-   "version": "2026.11.23",
+   "version": "2026.12.02",
    "url": "banks/state_ri_motorcycle.json"
   },
   "state_sc_motorcycle": {
