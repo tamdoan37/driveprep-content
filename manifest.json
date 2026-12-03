@@ -1,6 +1,6 @@
 {
- "version": "2026.12.03.7",
- "generated_at": "2026-12-03T13:38:52.485Z",
+ "version": "2026.12.03.8",
+ "generated_at": "2026-12-03T13:44:11.678Z",
  "banks": {
   "core_car": {
    "version": "2026.11.30.4",
@@ -27,7 +27,7 @@
    "url": "banks/state_ar.json"
   },
   "state_az": {
-   "version": "2026.12.03.5",
+   "version": "2026.12.03.6",
    "url": "banks/state_az.json"
   },
   "state_ca": {
@@ -87,7 +87,7 @@
    "url": "banks/state_la.json"
   },
   "state_ma": {
-   "version": "2026.12.03.5",
+   "version": "2026.12.03.6",
    "url": "banks/state_ma.json"
   },
   "state_md": {
@@ -119,7 +119,7 @@
    "url": "banks/state_mt.json"
   },
   "state_nc": {
-   "version": "2026.12.03.7",
+   "version": "2026.12.03.8",
    "url": "banks/state_nc.json"
   },
   "state_nd": {
@@ -191,7 +191,7 @@
    "url": "banks/state_ut.json"
   },
   "state_va": {
-   "version": "2026.12.03.6",
+   "version": "2026.12.03.7",
    "url": "banks/state_va.json"
   },
   "state_vt": {
@@ -199,7 +199,7 @@
    "url": "banks/state_vt.json"
   },
   "state_wa": {
-   "version": "2026.12.03.6",
+   "version": "2026.12.03.7",
    "url": "banks/state_wa.json"
   },
   "state_wi": {
