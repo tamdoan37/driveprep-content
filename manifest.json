@@ -1,6 +1,6 @@
 {
- "version": "2026.12.03.3",
- "generated_at": "2026-12-03T00:35:18.182Z",
+ "version": "2026.12.03.6",
+ "generated_at": "2026-12-03T04:33:35.486Z",
  "banks": {
   "core_car": {
    "version": "2026.11.30.4",
@@ -31,7 +31,7 @@
    "url": "banks/state_az.json"
   },
   "state_ca": {
-   "version": "2026.12.02",
+   "version": "2026.12.03.2",
    "url": "banks/state_ca.json"
   },
   "state_co": {
@@ -51,7 +51,7 @@
    "url": "banks/state_fl.json"
   },
   "state_ga": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.4",
    "url": "banks/state_ga.json"
   },
   "state_hi": {
@@ -67,7 +67,7 @@
    "url": "banks/state_id.json"
   },
   "state_il": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.3",
    "url": "banks/state_il.json"
   },
   "state_in": {
@@ -99,7 +99,7 @@
    "url": "banks/state_me.json"
   },
   "state_mi": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.3",
    "url": "banks/state_mi.json"
   },
   "state_mn": {
@@ -147,11 +147,11 @@
    "url": "banks/state_nv.json"
   },
   "state_ny": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.4",
    "url": "banks/state_ny.json"
   },
   "state_oh": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.5",
    "url": "banks/state_oh.json"
   },
   "state_ok": {
@@ -163,7 +163,7 @@
    "url": "banks/state_or.json"
   },
   "state_pa": {
-   "version": "2026.12.03.2",
+   "version": "2026.12.03.4",
    "url": "banks/state_pa.json"
   },
   "state_ri": {
@@ -183,7 +183,7 @@
    "url": "banks/state_tn.json"
   },
   "state_tx": {
-   "version": "2026.12.02",
+   "version": "2026.12.03",
    "url": "banks/state_tx.json"
   },
   "state_ut": {
@@ -203,7 +203,7 @@
    "url": "banks/state_wa.json"
   },
   "state_wi": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.3",
    "url": "banks/state_wi.json"
   },
   "state_wv": {
@@ -347,7 +347,7 @@
    "url": "banks/state_nv_cdl.json"
   },
   "state_ny_cdl": {
-   "version": "2026.12.02.2",
+   "version": "2026.12.03",
    "url": "banks/state_ny_cdl.json"
   },
   "state_oh_cdl": {
@@ -363,7 +363,7 @@
    "url": "banks/state_or_cdl.json"
   },
   "state_pa_cdl": {
-   "version": "2026.12.03.2",
+   "version": "2026.12.03.3",
    "url": "banks/state_pa_cdl.json"
   },
   "state_ri_cdl": {
@@ -383,7 +383,7 @@
    "url": "banks/state_tn_cdl.json"
   },
   "state_tx_cdl": {
-   "version": "2026.12.02.3",
+   "version": "2026.12.03",
    "url": "banks/state_tx_cdl.json"
   },
   "state_ut_cdl": {
@@ -403,7 +403,7 @@
    "url": "banks/state_wa_cdl.json"
   },
   "state_wi_cdl": {
-   "version": "2026.12.02",
+   "version": "2026.12.03",
    "url": "banks/state_wi_cdl.json"
   },
   "state_wv_cdl": {
@@ -431,7 +431,7 @@
    "url": "banks/state_az_motorcycle.json"
   },
   "state_ca_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.3",
    "url": "banks/state_ca_motorcycle.json"
   },
   "state_co_motorcycle": {
@@ -467,7 +467,7 @@
    "url": "banks/state_id_motorcycle.json"
   },
   "state_il_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.3",
    "url": "banks/state_il_motorcycle.json"
   },
   "state_in_motorcycle": {
@@ -547,7 +547,7 @@
    "url": "banks/state_nv_motorcycle.json"
   },
   "state_ny_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.2",
    "url": "banks/state_ny_motorcycle.json"
   },
   "state_oh_motorcycle": {
@@ -563,7 +563,7 @@
    "url": "banks/state_or_motorcycle.json"
   },
   "state_pa_motorcycle": {
-   "version": "2026.12.03.3",
+   "version": "2026.12.03.6",
    "url": "banks/state_pa_motorcycle.json"
   },
   "state_ri_motorcycle": {
@@ -583,7 +583,7 @@
    "url": "banks/state_tn_motorcycle.json"
   },
   "state_tx_motorcycle": {
-   "version": "2026.12.02.2",
+   "version": "2026.12.03.3",
    "url": "banks/state_tx_motorcycle.json"
   },
   "state_ut_motorcycle": {
@@ -603,7 +603,7 @@
    "url": "banks/state_wa_motorcycle.json"
   },
   "state_wi_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.03.4",
    "url": "banks/state_wi_motorcycle.json"
   },
   "state_wv_motorcycle": {
