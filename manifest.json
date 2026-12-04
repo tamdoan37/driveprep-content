@@ -1,6 +1,6 @@
 {
  "version": "2026.12.04.4",
- "generated_at": "2026-12-04T17:50:56.193Z",
+ "generated_at": "2026-12-04T17:56:11.733Z",
  "banks": {
   "core_car": {
    "version": "2026.11.30.4",
@@ -455,7 +455,7 @@
    "url": "banks/state_ga_motorcycle.json"
   },
   "state_hi_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_hi_motorcycle.json"
   },
   "state_ia_motorcycle": {
@@ -495,7 +495,7 @@
    "url": "banks/state_md_motorcycle.json"
   },
   "state_me_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_me_motorcycle.json"
   },
   "state_mi_motorcycle": {
