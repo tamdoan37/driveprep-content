@@ -1,6 +1,6 @@
 {
- "version": "2026.12.04.2",
- "generated_at": "2026-12-04T07:25:38.019Z",
+ "version": "2026.12.04.3",
+ "generated_at": "2026-12-04T07:35:43.334Z",
  "banks": {
   "core_car": {
    "version": "2026.11.30.4",
@@ -15,7 +15,7 @@
    "url": "banks/core_motorcycle.json"
   },
   "state_ak": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_ak.json"
   },
   "state_al": {
@@ -43,7 +43,7 @@
    "url": "banks/state_ct.json"
   },
   "state_de": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_de.json"
   },
   "state_fl": {
@@ -95,7 +95,7 @@
    "url": "banks/state_md.json"
   },
   "state_me": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_me.json"
   },
   "state_mi": {
@@ -115,7 +115,7 @@
    "url": "banks/state_ms.json"
   },
   "state_mt": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_mt.json"
   },
   "state_nc": {
@@ -123,11 +123,11 @@
    "url": "banks/state_nc.json"
   },
   "state_nd": {
-   "version": "2026.12.03",
+   "version": "2026.12.04",
    "url": "banks/state_nd.json"
   },
   "state_ne": {
-   "version": "2026.12.04.2",
+   "version": "2026.12.04.3",
    "url": "banks/state_ne.json"
   },
   "state_nh": {
