@@ -1,6 +1,6 @@
 {
  "version": "2026.12.05.5",
- "generated_at": "2026-12-05T02:38:54.024Z",
+ "generated_at": "2026-12-05T03:02:34.581Z",
  "banks": {
   "core_car": {
    "version": "2026.12.05.5",
@@ -11,7 +11,7 @@
    "url": "banks/core_cdl.json"
   },
   "core_motorcycle": {
-   "version": "2026.12.05",
+   "version": "2026.12.05.2",
    "url": "banks/core_motorcycle.json"
   },
   "state_ak": {
