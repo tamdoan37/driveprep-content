@@ -1,6 +1,6 @@
 {
  "version": "2026.12.05.5",
- "generated_at": "2026-12-05T03:02:34.581Z",
+ "generated_at": "2026-12-05T03:10:09.734Z",
  "banks": {
   "core_car": {
    "version": "2026.12.05.5",
@@ -99,7 +99,7 @@
    "url": "banks/state_me.json"
   },
   "state_mi": {
-   "version": "2026.12.04.9",
+   "version": "2026.12.05",
    "url": "banks/state_mi.json"
   },
   "state_mn": {
