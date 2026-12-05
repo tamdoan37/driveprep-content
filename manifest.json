@@ -1,13 +1,13 @@
 {
  "version": "2026.12.05.3",
- "generated_at": "2026-12-05T01:28:43.743Z",
+ "generated_at": "2026-12-05T01:41:57.729Z",
  "banks": {
   "core_car": {
    "version": "2026.12.05.3",
    "url": "banks/core_car.json"
   },
   "core_cdl": {
-   "version": "2026.12.04.11",
+   "version": "2026.12.05",
    "url": "banks/core_cdl.json"
   },
   "core_motorcycle": {
