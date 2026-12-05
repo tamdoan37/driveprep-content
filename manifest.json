@@ -1,6 +1,6 @@
 {
  "version": "2026.12.05.5",
- "generated_at": "2026-12-05T01:55:42.393Z",
+ "generated_at": "2026-12-05T02:38:54.024Z",
  "banks": {
   "core_car": {
    "version": "2026.12.05.5",
@@ -163,7 +163,7 @@
    "url": "banks/state_or.json"
   },
   "state_pa": {
-   "version": "2026.12.04.9",
+   "version": "2026.12.05",
    "url": "banks/state_pa.json"
   },
   "state_ri": {
@@ -183,7 +183,7 @@
    "url": "banks/state_tn.json"
   },
   "state_tx": {
-   "version": "2026.12.04.11",
+   "version": "2026.12.05",
    "url": "banks/state_tx.json"
   },
   "state_ut": {
@@ -363,7 +363,7 @@
    "url": "banks/state_or_cdl.json"
   },
   "state_pa_cdl": {
-   "version": "2026.12.04.9",
+   "version": "2026.12.05",
    "url": "banks/state_pa_cdl.json"
   },
   "state_ri_cdl": {
@@ -427,7 +427,7 @@
    "url": "banks/state_ar_motorcycle.json"
   },
   "state_az_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.05",
    "url": "banks/state_az_motorcycle.json"
   },
   "state_ca_motorcycle": {
@@ -451,11 +451,11 @@
    "url": "banks/state_fl_motorcycle.json"
   },
   "state_ga_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.05",
    "url": "banks/state_ga_motorcycle.json"
   },
   "state_hi_motorcycle": {
-   "version": "2026.12.04",
+   "version": "2026.12.05",
    "url": "banks/state_hi_motorcycle.json"
   },
   "state_ia_motorcycle": {
@@ -467,7 +467,7 @@
    "url": "banks/state_id_motorcycle.json"
   },
   "state_il_motorcycle": {
-   "version": "2026.12.04.8",
+   "version": "2026.12.05",
    "url": "banks/state_il_motorcycle.json"
   },
   "state_in_motorcycle": {
@@ -479,7 +479,7 @@
    "url": "banks/state_ks_motorcycle.json"
   },
   "state_ky_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.05",
    "url": "banks/state_ky_motorcycle.json"
   },
   "state_la_motorcycle": {
@@ -503,7 +503,7 @@
    "url": "banks/state_mi_motorcycle.json"
   },
   "state_mn_motorcycle": {
-   "version": "2026.12.04",
+   "version": "2026.12.05",
    "url": "banks/state_mn_motorcycle.json"
   },
   "state_mo_motorcycle": {
@@ -551,7 +551,7 @@
    "url": "banks/state_ny_motorcycle.json"
   },
   "state_oh_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.05",
    "url": "banks/state_oh_motorcycle.json"
   },
   "state_ok_motorcycle": {
@@ -559,11 +559,11 @@
    "url": "banks/state_ok_motorcycle.json"
   },
   "state_or_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.05",
    "url": "banks/state_or_motorcycle.json"
   },
   "state_pa_motorcycle": {
-   "version": "2026.12.04.8",
+   "version": "2026.12.05",
    "url": "banks/state_pa_motorcycle.json"
   },
   "state_ri_motorcycle": {
@@ -599,7 +599,7 @@
    "url": "banks/state_vt_motorcycle.json"
   },
   "state_wa_motorcycle": {
-   "version": "2026.12.03",
+   "version": "2026.12.05",
    "url": "banks/state_wa_motorcycle.json"
   },
   "state_wi_motorcycle": {
