@@ -1,6 +1,6 @@
 {
  "version": "2026.12.05.5",
- "generated_at": "2026-12-05T17:24:12.887Z",
+ "generated_at": "2026-12-05T18:29:06.806Z",
  "banks": {
   "core_car": {
    "version": "2026.12.05.5",
@@ -147,7 +147,7 @@
    "url": "banks/state_nv.json"
   },
   "state_ny": {
-   "version": "2026.12.04.9",
+   "version": "2026.12.05",
    "url": "banks/state_ny.json"
   },
   "state_oh": {
