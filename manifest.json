@@ -1,9 +1,9 @@
 {
- "version": "2026.12.04.16",
- "generated_at": "2026-12-04T20:17:25.984Z",
+ "version": "2026.12.05.3",
+ "generated_at": "2026-12-05T01:28:43.743Z",
  "banks": {
   "core_car": {
-   "version": "2026.12.04.16",
+   "version": "2026.12.05.3",
    "url": "banks/core_car.json"
   },
   "core_cdl": {
@@ -47,7 +47,7 @@
    "url": "banks/state_de.json"
   },
   "state_fl": {
-   "version": "2026.12.04.11",
+   "version": "2026.12.05",
    "url": "banks/state_fl.json"
   },
   "state_ga": {
