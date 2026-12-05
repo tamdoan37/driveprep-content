@@ -1,6 +1,6 @@
 {
  "version": "2026.12.05.5",
- "generated_at": "2026-12-05T03:32:35.820Z",
+ "generated_at": "2026-12-05T03:39:04.817Z",
  "banks": {
   "core_car": {
    "version": "2026.12.05.5",
@@ -363,7 +363,7 @@
    "url": "banks/state_or_cdl.json"
   },
   "state_pa_cdl": {
-   "version": "2026.12.05",
+   "version": "2026.12.05.2",
    "url": "banks/state_pa_cdl.json"
   },
   "state_ri_cdl": {
