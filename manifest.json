@@ -1,17 +1,17 @@
 {
- "version": "2026.12.07.2",
- "generated_at": "2026-12-07T04:21:03.704Z",
+ "version": "2026.12.07.3",
+ "generated_at": "2026-12-07T06:15:02.891Z",
  "banks": {
   "core_car": {
-   "version": "2026.12.07",
+   "version": "2026.12.07.2",
    "url": "banks/core_car.json"
   },
   "core_cdl": {
-   "version": "2026.12.07.2",
+   "version": "2026.12.07.3",
    "url": "banks/core_cdl.json"
   },
   "core_motorcycle": {
-   "version": "2026.12.07",
+   "version": "2026.12.07.2",
    "url": "banks/core_motorcycle.json"
   },
   "state_ak": {
@@ -111,7 +111,7 @@
    "url": "banks/state_mo.json"
   },
   "state_ms": {
-   "version": "2026.12.06.4",
+   "version": "2026.12.07",
    "url": "banks/state_ms.json"
   },
   "state_mt": {
@@ -171,7 +171,7 @@
    "url": "banks/state_ri.json"
   },
   "state_sc": {
-   "version": "2026.12.06.3",
+   "version": "2026.12.07",
    "url": "banks/state_sc.json"
   },
   "state_sd": {
